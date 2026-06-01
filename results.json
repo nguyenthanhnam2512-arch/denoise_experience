@@ -1,0 +1,66 @@
+[
+  {
+    "file": "02_lecture_room",
+    "snr_raw_dB": 23.4,
+    "dnsmos_raw": {
+      "SIG": 2.885,
+      "BAK": 1.809,
+      "OVRL": 1.779
+    },
+    "dnsmos_dfn3": {
+      "SIG": 2.187,
+      "BAK": 3.343,
+      "OVRL": 1.86
+    },
+    "delta_ovrl": 0.081,
+    "rtf": 0.0234
+  },
+  {
+    "file": "03_interview",
+    "snr_raw_dB": 76.0,
+    "dnsmos_raw": {
+      "SIG": 1.777,
+      "BAK": 3.596,
+      "OVRL": 1.598
+    },
+    "dnsmos_dfn3": {
+      "SIG": 2.351,
+      "BAK": 3.943,
+      "OVRL": 1.91
+    },
+    "delta_ovrl": 0.312,
+    "rtf": 0.0226
+  },
+  {
+    "file": "04_music_bgm",
+    "snr_raw_dB": 135.8,
+    "dnsmos_raw": {
+      "SIG": 2.493,
+      "BAK": 2.256,
+      "OVRL": 1.818
+    },
+    "dnsmos_dfn3": {
+      "SIG": 1.922,
+      "BAK": 3.944,
+      "OVRL": 1.864
+    },
+    "delta_ovrl": 0.046,
+    "rtf": 0.0243
+  },
+  {
+    "file": "05_outdoor_noise",
+    "snr_raw_dB": 11.2,
+    "dnsmos_raw": {
+      "SIG": 1.041,
+      "BAK": 1.04,
+      "OVRL": 0.995
+    },
+    "dnsmos_dfn3": {
+      "SIG": 1.336,
+      "BAK": 3.081,
+      "OVRL": 1.13
+    },
+    "delta_ovrl": 0.135,
+    "rtf": 0.0228
+  }
+]

@@ -1,0 +1,11 @@
+# Bỏ qua file webm gốc (quá lớn)
+*.webm
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
